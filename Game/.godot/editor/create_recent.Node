@@ -1,0 +1,15 @@
+PointLight2D
+LightOccluder2D
+DirectionalLight2D
+Control
+WorldEnvironment
+Label
+TextureRect
+Button
+VBoxContainer
+Node2D
+AnimatedSprite2D
+CollisionShape2D
+NavigationAgent2D
+Camera2D
+Panel
